@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Profil - JASTIPIN</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+🛍️ JASTIPIN
+</div>
+
+
+<nav>
+
+<a href="index.html">
+Beranda
+</a>
+
+<a href="tambah-jastip.html">
+Jastip
+</a>
+
+<a href="pesanan.html">
+Pesanan
+</a>
+
+<a href="profil.html">
+Profil
+</a>
+
+</nav>
+
+
+</header>
+
+
+
+<div class="detail-container">
+
+
+<h1>
+👤 Profil Saya
+</h1>
+
+
+<h2 id="nama-user"></h2>
+
+
+<p id="email-user"></p>
+
+
+
+<button onclick="logout()">
+Logout
+</button>
+
+
+</div>
+
+
+
+
+<script>
+
+
+let user = JSON.parse(
+localStorage.getItem("user")
+);
+
+
+
+if(user){
+
+
+document.getElementById("nama-user").innerHTML =
+user.nama;
+
+
+document.getElementById("email-user").innerHTML =
+user.email;
+
+
+}
+
+
+function logout(){
+
+
+localStorage.removeItem("login");
+
+
+alert("Berhasil logout 💗");
+
+
+window.location.href="login.html";
+
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

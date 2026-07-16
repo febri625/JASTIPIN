@@ -1,0 +1,745 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+
+
+body{
+
+    background:#fff7fb;
+
+    color:#333;
+
+}
+
+/* NAVBAR */
+
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 60px;
+
+    background:white;
+
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+.logo{
+
+    font-size:26px;
+
+    font-weight:bold;
+
+    color:#d63384;
+
+}
+
+
+
+nav a{
+
+    text-decoration:none;
+
+    margin:0 15px;
+
+    color:#555;
+
+}
+
+
+
+nav a:hover{
+
+    color:#d63384;
+
+}
+
+
+
+.login{
+
+    background:#d63384;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 25px;
+
+    border-radius:20px;
+
+}
+/* HERO */
+
+
+.hero{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    padding:80px;
+
+}
+
+
+
+.hero-text{
+
+    width:50%;
+
+}
+
+
+
+.hero h1{
+
+    font-size:45px;
+
+    color:#c2185b;
+
+}
+
+
+
+.hero p{
+
+    margin:20px 0;
+
+    font-size:18px;
+
+}
+
+
+
+.hero button{
+
+    background:#c2185b;
+
+    color:white;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:30px;
+
+}
+
+
+
+.hero-image{
+
+    font-size:150px;
+
+}
+
+/* CARD */
+
+
+.kategori,
+.jastip{
+
+    padding:40px 60px;
+
+}
+
+
+
+h2{
+
+    text-align:center;
+
+    color:#c2185b;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.card-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+}
+
+
+
+.card{
+
+    background:white;
+
+    width:200px;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 15px #ddd;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* PRODUK */
+
+
+.produk{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+}
+
+
+
+.produk-card{
+
+    background:white;
+
+    width:280px;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 15px #ddd;
+
+}
+
+
+
+.produk-card img{
+
+    width:100%;
+
+    height:200px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+}
+
+.produk-card span{
+
+    color:#d63384;
+
+    font-weight:bold;
+
+}
+
+footer{
+
+    margin-top:50px;
+
+    padding:20px;
+
+    text-align:center;
+
+    background:#c2185b;
+
+    color:white;
+
+}
+
+/* DETAIL PAGE */
+
+
+.detail-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:50px;
+
+    padding:70px;
+
+}
+
+
+
+.detail-image img{
+
+    width:400px;
+
+    height:400px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+}
+
+
+
+.detail-info{
+
+    width:400px;
+
+}
+
+
+
+.detail-info h1{
+
+    color:#c2185b;
+
+    font-size:35px;
+
+}
+
+
+
+.lokasi{
+
+    color:#d63384;
+
+    margin:15px 0;
+
+}
+
+
+
+.seller{
+
+    margin-top:30px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 15px #ddd;
+
+}
+
+
+
+.pesan{
+
+    margin-top:30px;
+
+    background:#c2185b;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 40px;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+}
+
+
+
+.pesan:hover{
+
+    background:#a3154d;
+
+}
+
+.link-card{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* LOGIN REGISTER */
+
+
+.auth-container{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.auth-box{
+
+    background:white;
+
+    width:350px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 5px 20px #ddd;
+
+}
+
+
+
+.auth-box h1{
+
+    color:#c2185b;
+
+}
+
+
+
+.auth-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:10px 0;
+
+    border-radius:15px;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+.auth-button{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:20px 0;
+
+    background:#c2185b;
+
+    color:white;
+
+    border:none;
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+/* DASHBOARD */
+
+
+.dashboard{
+
+    padding:60px;
+
+}
+
+
+
+.dashboard h1{
+
+    color:#c2185b;
+
+}
+
+
+
+.dashboard-card{
+
+    background:white;
+
+    margin-top:30px;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:0 5px 15px #ddd;
+
+}
+
+
+
+.dashboard-card button{
+
+    background:#c2185b;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:20px;
+
+}
+
+/* FORM JASTIP */
+
+
+.form-jastip{
+
+    padding:60px;
+
+}
+
+
+
+.form-jastip h1{
+
+    text-align:center;
+
+    color:#c2185b;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+.form-box{
+
+    width:500px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    box-shadow:0 5px 20px #ddd;
+
+}
+
+
+
+.form-box label{
+
+    display:block;
+
+    margin-top:15px;
+
+    margin-bottom:8px;
+
+    color:#555;
+
+    font-weight:bold;
+
+}
+
+
+
+.form-box input,
+.form-box select,
+.form-box textarea{
+
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    border:1px solid #ddd;
+
+}
+
+.form-box textarea{
+
+    height:120px;
+
+    resize:none;
+
+}
+
+.form-box button{
+
+    margin-top:25px;
+
+}
+
+.detail-container{
+
+width:80%;
+margin:40px auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.detail-container h1{
+
+color:#d63384;
+
+}
+
+
+.detail-container button{
+
+background:#d63384;
+
+color:white;
+
+border:none;
+
+padding:12px 25px;
+
+border-radius:20px;
+
+cursor:pointer;
+
+}
+
+.chat-container{
+
+width:80%;
+margin:40px auto;
+
+background:white;
+
+padding:25px;
+
+border-radius:20px;
+
+}
+
+
+.chat-box{
+
+height:300px;
+
+border:1px solid #ddd;
+
+padding:15px;
+
+overflow:auto;
+
+}
+
+
+.penyedia{
+
+background:#f8d7e8;
+
+padding:10px;
+
+border-radius:15px;
+
+width:fit-content;
+
+}
+
+
+.user{
+
+background:#d63384;
+
+color:white;
+
+padding:10px;
+
+border-radius:15px;
+
+width:fit-content;
+
+margin-left:auto;
+
+}
+
+
+.input-chat{
+
+display:flex;
+
+gap:10px;
+
+margin-top:20px;
+
+}
+
+
+.input-chat input{
+
+flex:1;
+
+padding:10px;
+
+border-radius:20px;
+
+border:1px solid #ddd;
+
+}
+
+
+.input-chat button{
+
+background:#d63384;
+
+color:white;
+
+border:none;
+
+padding:10px 20px;
+
+border-radius:20px;
+
+}
+.produk-img{
+
+width:100%;
+
+height:180px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+margin-bottom:15px;
+
+}

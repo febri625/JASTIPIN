@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Dashboard - JASTIPIN</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+
+<div class="logo">
+🛍️ JASTIPIN
+</div>
+
+
+
+<nav>
+
+<a href="index.html">
+Beranda
+</a>
+
+
+<a href="dashboard.html">
+Dashboard
+</a>
+
+
+<a href="pesanan.html">
+Pesanan
+</a>
+
+</nav>
+
+<a href="profil.html">
+
+<button class="login">
+Profil
+</button>
+
+</a>
+
+</header>
+
+<section class="dashboard">
+
+
+<h1 id="nama-dashboard">
+Halo 👋
+</h1>
+
+
+<p>
+Selamat datang di Dashboard JASTIPIN
+</p>
+<div class="dashboard-card">
+
+
+<h2>
+📦 Jastip Saya
+</h2>
+
+
+<div id="list-jastip">
+
+<p>
+Belum ada barang yang ditambahkan
+</p>
+
+</div>
+
+
+<a href="tambah-jastip.html">
+
+<button>
+Tambah Jastip
+</button>
+
+</a>
+
+</div>
+
+<div class="dashboard-card">
+
+
+<h2>
+🛒 Pesanan Saya
+</h2>
+
+<div id="list-pesanan">
+
+<p>
+Belum ada pesanan
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+
+// tampil nama user
+
+let user = JSON.parse(
+localStorage.getItem("user")
+);
+
+
+if(user){
+
+document.getElementById(
+"nama-dashboard"
+).innerHTML =
+"Halo, " + user.nama + " 👋";
+
+}
+
+// tampil jastip
+
+let jastip =
+JSON.parse(
+localStorage.getItem("jastip")
+) || [];
+
+
+let listJastip =
+document.getElementById(
+"list-jastip"
+);
+
+
+if(jastip.length > 0){
+
+
+listJastip.innerHTML="";
+
+
+jastip.forEach((data,index)=>{
+
+
+listJastip.innerHTML += `
+
+
+<div class="produk-card">
+
+
+<h3>
+${data.nama}
+</h3>
+
+
+<p>
+${data.deskripsi}
+</p>
+
+
+<p>
+💰 Rp${data.harga}
+</p>
+
+
+<span>
+Fee Rp${data.fee}
+</span>
+
+
+<br><br>
+
+
+<button onclick="lihatDetail(${index})">
+👀 Detail
+</button>
+
+
+<button onclick="editJastip(${index})">
+✏️ Edit
+</button>
+
+
+<button onclick="hapusJastip(${index})">
+🗑️ Hapus
+</button>
+
+
+</div>
+
+
+`;
+
+
+});
+
+
+}
+
+
+// tampil pesanan
+
+let pesanan =
+JSON.parse(
+localStorage.getItem("pesanan")
+) || [];
+
+
+let listPesanan =
+document.getElementById(
+"list-pesanan"
+);
+
+
+if(pesanan.length > 0){
+
+listPesanan.innerHTML="";
+
+pesanan.forEach((data)=>{
+
+listPesanan.innerHTML += `
+
+<div class="produk-card">
+
+<h3>
+${data.nama}
+</h3>
+
+<p>
+Status : Diproses
+</p>
+
+</div>
+
+
+`;
+
+
+});
+
+
+}
+
+function hapusJastip(index){
+
+
+let yakin =
+confirm("Hapus jastip ini?");
+
+
+if(yakin){
+
+
+let data =
+JSON.parse(
+localStorage.getItem("jastip")
+);
+
+
+
+data.splice(index,1);
+
+
+
+localStorage.setItem(
+"jastip",
+JSON.stringify(data)
+);
+
+
+
+alert("Jastip berhasil dihapus 💗");
+
+
+location.reload();
+
+
+}
+
+
+}
+
+function editJastip(index){
+
+
+let data =
+JSON.parse(
+localStorage.getItem("jastip")
+);
+
+
+
+let namaBaru =
+prompt(
+"Ubah nama jastip:",
+data[index].nama
+);
+
+
+
+if(namaBaru){
+
+
+data[index].nama =
+namaBaru;
+
+
+
+localStorage.setItem(
+"jastip",
+JSON.stringify(data)
+);
+
+alert("Jastip berhasil diubah ✨");
+
+location.reload();
+}
+
+}
+
+function lihatDetail(index){
+
+
+let data =
+JSON.parse(
+localStorage.getItem("jastip")
+);
+
+
+localStorage.setItem(
+"detailProduk",
+JSON.stringify(data[index])
+);
+
+
+window.location.href="detail.html";
+
+
+}
+</script>
+
+</body>
+
+</html>

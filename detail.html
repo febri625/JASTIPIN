@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Jastip - JASTIPIN</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<nav>
+    <h2>JASTIPIN 💗</h2>
+
+    <div>
+        <a href="index.html">Beranda</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="tambah.html">Tambah Jastip</a>
+    </div>
+
+</nav>
+
+
+<section class="detail-container">
+
+
+    <div class="detail-card">
+
+
+        <img id="gambarProduk" src="" alt="Produk">
+
+
+        <div class="detail-info">
+
+
+            <h1 id="namaProduk">
+                Nama Produk
+            </h1>
+
+
+            <p>
+                Kategori :
+                <span id="kategoriProduk"></span>
+            </p>
+
+
+            <p>
+                Harga :
+                <b id="hargaProduk"></b>
+            </p>
+
+
+            <p>
+                Deskripsi :
+            </p>
+
+
+            <p id="deskripsiProduk">
+                Barang jastip pilihan terbaik.
+            </p>
+
+
+            <button onclick="pesan()">
+                Pesan Sekarang 💗
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<script>
+
+
+let data = JSON.parse(localStorage.getItem("detailProduk"));
+
+
+if(data){
+
+document.getElementById("namaProduk").innerHTML=data.nama;
+
+document.getElementById("kategoriProduk").innerHTML=data.kategori;
+
+document.getElementById("hargaProduk").innerHTML=
+"Rp "+data.harga;
+
+
+document.getElementById("gambarProduk").src=data.gambar;
+
+
+}
+
+
+
+function pesan(){
+
+alert(
+"Pesanan berhasil dibuat 💗\nAdmin akan menghubungi kamu."
+);
+
+}
+
+
+
+</script>
+
+
+</body>
+
+</html>

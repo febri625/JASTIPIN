@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Pesanan - JASTIPIN</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+🛍️ JASTIPIN
+</div>
+
+
+<nav>
+
+<a href="index.html">
+Beranda
+</a>
+
+<a href="tambah-jastip.html">
+Jastip
+</a>
+
+<a href="pesanan.html">
+Pesanan
+</a>
+
+<a href="profil.html">
+Profil
+</a>
+
+</nav>
+
+
+</header>
+
+
+
+
+<section class="jastip">
+
+
+<h2>
+Pesanan Saya 📦
+</h2>
+
+
+<div id="pesanan-container">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<script>
+
+
+let container =
+document.getElementById(
+"pesanan-container"
+);
+
+
+
+let pesanan =
+JSON.parse(
+localStorage.getItem("pesanan")
+) || [];
+
+
+
+if(pesanan.length == 0){
+
+
+container.innerHTML = `
+
+<div class="produk-card">
+
+<h3>
+Belum ada pesanan
+</h3>
+
+<p>
+Yuk cari jastip favoritmu ✨
+</p>
+
+</div>
+
+`;
+
+
+}
+
+
+
+pesanan.forEach((data)=>{
+
+
+container.innerHTML += `
+
+
+<div class="produk-card">
+
+
+<h3>
+${data.nama}
+</h3>
+
+
+<p>
+${data.deskripsi}
+</p>
+
+
+<p>
+💰 Rp${data.harga}
+</p>
+
+
+<span>
+Status : Diproses
+</span>
+
+
+</div>
+
+
+`;
+
+
+
+});
+
+
+</script>
+
+
+
+</body>
+
+</html>

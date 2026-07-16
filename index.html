@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JASTIPIN - Jasa Titip Kekinian</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+<header>
+
+    <div class="logo">
+        🛍️ JASTIPIN
+    </div>
+
+
+    <nav>
+
+<a href="index.html">
+Beranda
+</a>
+
+<a href="dashboard.html" id="menu-dashboard">
+Dashboard
+</a>
+
+<a href="jastip.html">
+Jastip
+</a>
+
+
+<a href="pesanan.html">
+Pesanan
+</a>
+
+
+<a href="profil.html">
+Profil
+</a>
+
+
+</nav>
+
+
+    <div id="akun">
+
+<a href="login.html">
+
+<button class="login">
+Login
+</button>
+
+</a>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>
+            Titip Barang Favoritmu
+            <br>
+            Jadi Lebih Mudah ✨
+        </h1>
+
+
+        <p>
+            Temukan jasa titip terpercaya dari berbagai daerah.
+            Mulai dari fashion, makanan, skincare hingga barang limited.
+        </p>
+
+        <a href="#jastip">
+        <button>
+            Cari Jastip
+        </button>
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+
+        🛒✨
+
+    </div>
+
+
+</section>
+
+<!-- KATEGORI -->
+
+<section class="kategori">
+
+<h2>
+Kategori Jastip
+</h2>
+
+
+<div class="card-container">
+
+
+<div class="card">
+    👗
+    <h3>Fashion</h3>
+    <p>Baju, tas, sepatu</p>
+</div>
+
+
+
+<div class="card">
+    🍜
+    <h3>Makanan</h3>
+    <p>Kuliner daerah</p>
+</div>
+
+
+
+<div class="card">
+    💄
+    <h3>Beauty</h3>
+    <p>Skincare & kosmetik</p>
+</div>
+
+
+
+<div class="card">
+    🎁
+    <h3>Limited Item</h3>
+    <p>Barang unik</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+<!-- LIST JASTIP -->
+
+<section class="jastip" id="jastip">
+
+
+<h2>
+Jastip Terbaru ✨
+</h2>
+
+
+<div class="produk" id="produk-container">
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 JASTIPIN | Titip Aman, Belanja Nyaman 💗
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+<script>
+
+tampilkanJastip();
+
+</script>
+
+<script>
+
+
+let akun =
+document.getElementById("akun");
+
+
+
+let user =
+JSON.parse(
+localStorage.getItem("user")
+);
+
+
+
+let statusLogin =
+localStorage.getItem("login");
+
+
+
+if(user && statusLogin){
+
+
+akun.innerHTML = `
+
+<a href="profil.html">
+
+<button class="login">
+
+👤 ${user.nama}
+
+</button>
+
+</a>
+
+`;
+
+
+}
+
+
+</script>
+
+<script>
+
+let userLogin =
+JSON.parse(
+localStorage.getItem("user")
+);
+let menuDashboard =
+document.getElementById(
+"menu-dashboard"
+);
+
+if(userLogin && userLogin.role=="pembeli"){
+menuDashboard.style.display="none";
+}
+</script>
+
+</body>
+
+</html>

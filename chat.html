@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Chat JASTIPIN</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+🛍️ JASTIPIN
+</div>
+
+
+<nav>
+
+<a href="index.html">
+Beranda
+</a>
+
+<a href="tambah-jastip.html">
+Jastip
+</a>
+
+<a href="pesanan.html">
+Pesanan
+</a>
+
+<a href="profil.html">
+Profil
+</a>
+
+</nav>
+
+</header>
+
+
+
+<div class="chat-container">
+
+
+<h2>
+💬 Chat Penyedia
+</h2>
+
+
+<div class="chat-box" id="chat-box">
+
+
+<p class="penyedia">
+Halo, ada yang bisa saya bantu? 😊
+</p>
+
+
+</div>
+
+
+
+<div class="input-chat">
+
+
+<input 
+type="text"
+id="pesan"
+placeholder="Tulis pesan..."
+>
+
+
+<button onclick="kirimPesan()">
+Kirim
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script>
+
+
+function kirimPesan(){
+
+
+let pesan =
+document.getElementById("pesan").value;
+
+
+
+if(pesan==""){
+return;
+}
+
+
+
+let chat =
+document.getElementById("chat-box");
+
+
+
+chat.innerHTML += `
+
+<p class="user">
+${pesan}
+</p>
+
+`;
+
+
+
+document.getElementById("pesan").value="";
+
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>

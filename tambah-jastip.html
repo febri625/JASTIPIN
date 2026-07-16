@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tambah Jastip - JASTIPIN</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<header>
+
+
+<div class="logo">
+🛍️ JASTIPIN
+</div>
+
+
+<nav>
+
+<a href="index.html">
+Beranda
+</a>
+
+
+<a href="dashboard.html">
+Dashboard
+</a>
+
+
+<a href="pesanan.html">
+Pesanan
+</a>
+
+
+</nav>
+
+
+</header>
+
+<section class="form-jastip">
+
+
+<h1>
+✨ Tambahkan Jastip Baru
+</h1>
+
+
+
+<div class="form-box">
+
+
+<label>
+Nama Barang
+</label>
+
+<input 
+id="nama"
+type="text"
+placeholder="Contoh: Lip Tint Korea">
+
+<label>
+Kategori
+</label>
+
+<select id="kategori">
+
+<option>
+Fashion
+</option>
+
+<option>
+Beauty
+</option>
+
+<option>
+Makanan
+</option>
+
+<option>
+Barang Limited
+</option>
+
+</select>
+
+<label>
+Harga Barang
+</label>
+
+<input 
+id="harga"
+type="number"
+placeholder="Contoh: 500000""
+>
+
+<label>
+Fee Jastip
+</label>
+
+<input 
+id="fee"
+type="number"
+placeholder="Contoh: 10000"
+>
+
+<textarea 
+id="deskripsi"
+placeholder="Jelaskan barang yang kamu titipkan">
+</textarea>
+
+<label>
+Link Foto
+</label>
+
+<input
+id="gambar"
+type="text"
+placeholder="Masukkan link gambar"
+>
+
+<button 
+onclick="simpanJastip()"
+class="auth-button">
+
+Simpan
+
+</button>
+
+</div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
